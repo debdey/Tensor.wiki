@@ -2,3 +2,4 @@ Neural Network Visualization: [Click Here](https://playground.tensorflow.org/#ac
 
 Practical Machine Learning with TensorFlow 2.0 : [Click Here](https://tfindiamooc.github.io/)
 
+IIT/Google Youtube Videos : [Click Here](https://www.youtube.com/playlist?list=PLyqSpQzTE6M8iQfnwmGhAq7OoSEWnXQRK)
